@@ -11,6 +11,8 @@ to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 - postgresql-aws-starter: avoid an additional DB roundtrip per NULL parameter without SQL type (JEAP-7981) by
   setting `spring.jdbc.getParameterType.ignore=true` (Spring does not detect the PostgreSQL driver behind the
   AWS JDBC Wrapper)
+- update jeap-messaging from 19.46.0 to 19.46.1
+- Refactor `CertificateHelperTest` so that the lambdas passed to `assertThrows` contain a single invocation
 
 ## [13.46.0] - 2026-12-09
 
