@@ -22,6 +22,10 @@ to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 - update jeap-spring-boot-vault-starter from 25.43.0 to 25.43.1
 - update jeap-spring-boot-vault-starter from 25.43.1 to 25.43.2
 - update jeap-starter from 25.43.2 to 25.44.0
+- update jeap-messaging from 19.46.2 to 19.47.0
+- update jeap-spring-boot-roles-anywhere-starter from 3.80.0 to 3.81.0
+- update jeap-crypto from 11.42.1 to 11.43.0
+- update jeap-spring-boot-vault-starter from 25.43.2 to 25.44.0
 
 ## [13.46.0] - 2026-12-09
 
